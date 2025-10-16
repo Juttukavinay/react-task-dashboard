@@ -1,0 +1,22 @@
+.login-page {
+  background: url("https://images.unsplash.com/photo-1504384308090-c894fdcc538d") center/cover no-repeat;
+  height: 100vh;
+}
+
+.login-container {
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(8px);
+  width: 380px;
+}
+
+.form-control {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  border: none;
+}
+
+.form-control:focus {
+  background-color: rgba(255, 255, 255, 0.2);
+  box-shadow: none;
+  color: #fff;
+}
